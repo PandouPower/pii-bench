@@ -1,0 +1,162 @@
+{"id": "s001", "text": "已登记陈静的邮箱 wangfang_hr@outlook.com 和手机15100884287，稍后发送确认函。", "entities": [{"type": "person_name", "value": "陈静"}, {"type": "email", "value": "wangfang_hr@outlook.com"}, {"type": "phone_cn", "value": "15100884287"}]}
+{"id": "s002", "text": "汇率按 7.12 计算，手续费另计。", "entities": []}
+{"id": "s003", "text": "入住登记需要身份证号 110105199310045997，前台已复印留存。", "entities": [{"type": "id_card_cn", "value": "110105199310045997"}]}
+{"id": "s004", "text": "银行卡号 6226093776313231 的持卡人信息需要更新，请尽快处理。", "entities": [{"type": "bank_card", "value": "6226093776313231"}]}
+{"id": "s005", "text": "我明天从南山区飞宁波，把陈静的电话15100884287发我一下。", "entities": [{"type": "location", "value": "南山区"}, {"type": "location", "value": "宁波"}, {"type": "person_name", "value": "陈静"}, {"type": "phone_cn", "value": "15100884287"}]}
+{"id": "s006", "text": "请把验证码发到16683714319，谢谢。", "entities": [{"type": "phone_cn", "value": "16683714319"}]}
+{"id": "s007", "text": "新员工杨帆的入职材料：身份证号 440106198906289384，银行卡号 6226093776313231，手机15100884287。", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "id_card_cn", "value": "440106198906289384"}, {"type": "bank_card", "value": "6226093776313231"}, {"type": "phone_cn", "value": "15100884287"}]}
+{"id": "s008", "text": "卡号 62220212345678901234 超过长度限制。", "entities": []}
+{"id": "s009", "text": "办理入职需要提供身份证号 110101199208271482，用于社保登记。", "entities": [{"type": "id_card_cn", "value": "110101199208271482"}]}
+{"id": "s010", "text": "你在辽宁省吗？刘德华说今天下午过来找你，电话16683714319。", "entities": [{"type": "location", "value": "辽宁省"}, {"type": "person_name", "value": "刘德华"}, {"type": "phone_cn", "value": "16683714319"}]}
+{"id": "s011", "text": "请财务部同事核对一下本月报销单，有问题在群里说。", "entities": []}
+{"id": "s012", "text": "停车场登记：车牌 湘GRSRDS，入场时间上午十点。", "entities": [{"type": "license_plate", "value": "湘GRSRDS"}]}
+{"id": "s013", "text": "小区门禁登记：车牌 蒙DWV18T，请开通通行权限。", "entities": [{"type": "license_plate", "value": "蒙DWV18T"}]}
+{"id": "s014", "text": "寄件人陈晨从重庆寄往广州，联系电话15663698010。", "entities": [{"type": "person_name", "value": "陈晨"}, {"type": "location", "value": "重庆"}, {"type": "location", "value": "广州"}, {"type": "phone_cn", "value": "15663698010"}]}
+{"id": "s015", "text": "姓名：张伟，电话：17305333885，邮箱：liuyang@qq.com。", "entities": [{"type": "person_name", "value": "张伟"}, {"type": "phone_cn", "value": "17305333885"}, {"type": "email", "value": "liuyang@qq.com"}]}
+{"id": "s016", "text": "发票抬头：中国移动，税号已备案，收件邮箱 wangwei35@qq.com。", "entities": [{"type": "organization", "value": "中国移动"}, {"type": "email", "value": "wangwei35@qq.com"}]}
+{"id": "s017", "text": "收件人杨帆，手机18311080707，寄往西宁。", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "phone_cn", "value": "18311080707"}, {"type": "location", "value": "西宁"}]}
+{"id": "s018", "text": "上季度客户满意度调查已经结束，结果下周公布。", "entities": []}
+{"id": "s019", "text": "编号 A12345 的申请已受理。", "entities": []}
+{"id": "s020", "text": "身份证号 45010319820325332 少了一位，请补充完整。", "entities": []}
+{"id": "s021", "text": "参会人员：张敏、张三、杨帆，会议地点西湖区。", "entities": [{"type": "person_name", "value": "张敏"}, {"type": "person_name", "value": "张三"}, {"type": "person_name", "value": "杨帆"}, {"type": "location", "value": "西湖区"}]}
+{"id": "s022", "text": "请丁磊核对一下，回电号码15663698010，谢谢。", "entities": [{"type": "person_name", "value": "丁磊"}, {"type": "phone_cn", "value": "15663698010"}]}
+{"id": "s023", "text": "官网链接 https://example.com/docs?id=12345 可以查看详细说明。", "entities": []}
+{"id": "s024", "text": "测试邮箱 test@localhost 无法接收外部邮件。", "entities": []}
+{"id": "s025", "text": "产品型号 A13812345678B，已停产。", "entities": []}
+{"id": "s026", "text": "测试环境的数据已经重置，之前的问题应该复现不了了。", "entities": []}
+{"id": "s027", "text": "资料已经发送至chenchen@qq.com，请查收。", "entities": [{"type": "email", "value": "chenchen@qq.com"}]}
+{"id": "s028", "text": "简历请投递至 yangfan38@outlook.com，邮件主题注明应聘岗位。", "entities": [{"type": "email", "value": "yangfan38@outlook.com"}]}
+{"id": "s029", "text": "简历筛选通过：张敏，应聘后端开发工程师。", "entities": [{"type": "person_name", "value": "张敏"}]}
+{"id": "s030", "text": "工单里填的身份证号 450103198203253320 系统提示校验不通过。", "entities": []}
+{"id": "s031", "text": "马云，我手机快没电了，有事打17897064910，或者发邮件到 hr.team84@qq.com。", "entities": [{"type": "person_name", "value": "马云"}, {"type": "phone_cn", "value": "17897064910"}, {"type": "email", "value": "hr.team84@qq.com"}]}
+{"id": "s032", "text": "系统日志显示接口在凌晨两点出现过一次超时，已自动重试。", "entities": []}
+{"id": "s033", "text": "【马化腾】已提交工单，手机15995478610。", "entities": [{"type": "person_name", "value": "马化腾"}, {"type": "phone_cn", "value": "15995478610"}]}
+{"id": "s034", "text": "当前版本 v2.3.1 修复了若干兼容性问题。", "entities": []}
+{"id": "s035", "text": "服务器地址 192.168.1.100，端口 8080。", "entities": []}
+{"id": "s036", "text": "他在平安银行办理了贷款，手机号 16654757287。", "entities": [{"type": "organization", "value": "平安银行"}, {"type": "phone_cn", "value": "16654757287"}]}
+{"id": "s037", "text": "车牌 京A1234 格式不完整，请重新填写。", "entities": []}
+{"id": "s038", "text": "请把发票抬头开成华为公司。", "entities": [{"type": "organization", "value": "华为公司"}]}
+{"id": "s039", "text": "客户董明珠和王伟都住在华东，电话分别是18719118876和18694122467。", "entities": [{"type": "person_name", "value": "董明珠"}, {"type": "person_name", "value": "王伟"}, {"type": "location", "value": "华东"}, {"type": "phone_cn", "value": "18719118876"}, {"type": "phone_cn", "value": "18694122467"}]}
+{"id": "s040", "text": "工单记录：用户李彦宏，手机号18311080707，所在城市山西省。", "entities": [{"type": "person_name", "value": "李彦宏"}, {"type": "phone_cn", "value": "18311080707"}, {"type": "location", "value": "山西省"}]}
+{"id": "s041", "text": "客户王健林（电话18719118876）要求把发票寄到河北省。", "entities": [{"type": "person_name", "value": "王健林"}, {"type": "phone_cn", "value": "18719118876"}, {"type": "location", "value": "河北省"}]}
+{"id": "s042", "text": "分期还款请转入 5143577583980853，备注写明期数。", "entities": [{"type": "bank_card", "value": "5143577583980853"}]}
+{"id": "s043", "text": "代码评审意见已经写在合并请求里了，麻烦抽空处理。", "entities": []}
+{"id": "s044", "text": "月租车位绑定车牌：宁Q2GRN警。", "entities": [{"type": "license_plate", "value": "宁Q2GRN警"}]}
+{"id": "s045", "text": "今天的培训改成了线上直播，链接稍后发到群里。", "entities": []}
+{"id": "s046", "text": "交警通知：晋SD53121在广东省有违章，请联系车主王健林。", "entities": [{"type": "license_plate", "value": "晋SD53121"}, {"type": "location", "value": "广东省"}, {"type": "person_name", "value": "王健林"}]}
+{"id": "s047", "text": "停车场月卡续费：车牌 豫TD58120，车主马云，电话15303918097。", "entities": [{"type": "license_plate", "value": "豫TD58120"}, {"type": "person_name", "value": "马云"}, {"type": "phone_cn", "value": "15303918097"}]}
+{"id": "s048", "text": "客户黄晓明的身份证号是 110101199208271482，手机号15995478610，请尽快完成实名审核。", "entities": [{"type": "person_name", "value": "黄晓明"}, {"type": "id_card_cn", "value": "110101199208271482"}, {"type": "phone_cn", "value": "15995478610"}]}
+{"id": "s049", "text": "合同签署日期为 2024年3月8日，有效期三年。", "entities": []}
+{"id": "s050", "text": "账户持有人马化腾，卡号6217008820271442698，开户网点在兰州。", "entities": [{"type": "person_name", "value": "马化腾"}, {"type": "bank_card", "value": "6217008820271442698"}, {"type": "location", "value": "兰州"}]}
+{"id": "s051", "text": "这批货先发到成都，剩下的下周再发。", "entities": [{"type": "location", "value": "成都"}]}
+{"id": "s052", "text": "我毕业于北京大学，专业是计算机科学与技术。", "entities": [{"type": "organization", "value": "北京大学"}]}
+{"id": "s053", "text": "项目负责人是成龙，有问题可以直接找他。", "entities": [{"type": "person_name", "value": "成龙"}]}
+{"id": "s054", "text": "付款账户：户名周杰伦，卡号621226274547316044，开户行人民银行。", "entities": [{"type": "person_name", "value": "周杰伦"}, {"type": "bank_card", "value": "621226274547316044"}, {"type": "organization", "value": "人民银行"}]}
+{"id": "s055", "text": "请把这份材料转交给董明珠。", "entities": [{"type": "person_name", "value": "董明珠"}]}
+{"id": "s056", "text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。", "entities": [{"type": "location", "value": "呼和浩特"}, {"type": "location", "value": "华北"}, {"type": "location", "value": "西藏"}, {"type": "person_name", "value": "陈静"}]}
+{"id": "s057", "text": "我们和中国工商银行签了三年的技术服务合同。", "entities": [{"type": "organization", "value": "中国工商银行"}]}
+{"id": "s058", "text": "银行开户资料：身份证 120104198511198245，本人已签字确认。", "entities": [{"type": "id_card_cn", "value": "120104198511198245"}]}
+{"id": "s059", "text": "会议纪要：由胡歌跟进客户反馈问题。", "entities": [{"type": "person_name", "value": "胡歌"}]}
+{"id": "s060", "text": "请把沪CXDDGL的违章记录和车主张三的联系电话15752411516发给我。", "entities": [{"type": "license_plate", "value": "沪CXDDGL"}, {"type": "person_name", "value": "张三"}, {"type": "phone_cn", "value": "15752411516"}]}
+{"id": "s061", "text": "请把会议地点改到武汉。", "entities": [{"type": "location", "value": "武汉"}]}
+{"id": "s062", "text": "王伟 | 电话：15358389295 | 邮箱：yangfan@outlook.com", "entities": [{"type": "person_name", "value": "王伟"}, {"type": "phone_cn", "value": "15358389295"}, {"type": "email", "value": "yangfan@outlook.com"}]}
+{"id": "s063", "text": "新版本安装包已经重新打包，稍后同步到下载页面。", "entities": []}
+{"id": "s064", "text": "客户填的卡号 4405989927380160 系统提示无效，请核对后重新提交。", "entities": []}
+{"id": "s065", "text": "体温 36.5 度，血压 120/80，一切正常。", "entities": []}
+{"id": "s066", "text": "这张卡的卡号是 4291523011040434，额度已经调整。", "entities": [{"type": "bank_card", "value": "4291523011040434"}]}
+{"id": "s067", "text": "我的手机号是15995478610，麻烦回电确认一下。", "entities": [{"type": "phone_cn", "value": "15995478610"}]}
+{"id": "s068", "text": "这次团建定在周六，想参加的同事在表格里报名。", "entities": []}
+{"id": "s069", "text": "林峰15303918097", "entities": [{"type": "person_name", "value": "林峰"}, {"type": "phone_cn", "value": "15303918097"}]}
+{"id": "s070", "text": "杨帆，电话17712592731，邮箱 contact@example.cn", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "phone_cn", "value": "17712592731"}, {"type": "email", "value": "contact@example.cn"}]}
+{"id": "s071", "text": "临时车牌 京I12345 无法识别。", "entities": []}
+{"id": "s072", "text": "身份证号500103196812059877，有效期至2030年5月。", "entities": [{"type": "id_card_cn", "value": "500103196812059877"}]}
+{"id": "s073", "text": "文档已经上传到共享目录，大家有空帮忙看一下格式。", "entities": []}
+{"id": "s074", "text": "订单联系人窦佳乐（18719118876）和雷军（17375090386）。", "entities": [{"type": "person_name", "value": "窦佳乐"}, {"type": "phone_cn", "value": "18719118876"}, {"type": "person_name", "value": "雷军"}, {"type": "phone_cn", "value": "17375090386"}]}
+{"id": "s075", "text": "联系人：胡歌；电话：15989416756；邮箱：wangfang_hr28@163.com；地址：太原。", "entities": [{"type": "person_name", "value": "胡歌"}, {"type": "phone_cn", "value": "15989416756"}, {"type": "email", "value": "wangfang_hr28@163.com"}, {"type": "location", "value": "太原"}]}
+{"id": "s076", "text": "请杨帆和李四把身份证号 500103196812059877、120104198511198245 发给我。", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "person_name", "value": "李四"}, {"type": "id_card_cn", "value": "500103196812059877"}, {"type": "id_card_cn", "value": "120104198511198245"}]}
+{"id": "s077", "text": "客户胡歌来电反馈订单异常，联系电话17141109000，邮箱 wangwei35@qq.com。", "entities": [{"type": "person_name", "value": "胡歌"}, {"type": "phone_cn", "value": "17141109000"}, {"type": "email", "value": "wangwei35@qq.com"}]}
+{"id": "s078", "text": "老版身份证号 110101900307123 已经升级为十八位。", "entities": []}
+{"id": "s079", "text": "批次号 8613812345678，共 200 件。", "entities": []}
+{"id": "s080", "text": "这份合同的付款方式是分三期，每期在月底前支付。", "entities": []}
+{"id": "s081", "text": "刚收到短信，宁PD95388的停车费还没交，车主好像是刘芳。", "entities": [{"type": "license_plate", "value": "宁PD95388"}, {"type": "person_name", "value": "刘芳"}]}
+{"id": "s082", "text": "我投了字节跳动的简历，邮箱是 support92@163.com，麻烦看一下。", "entities": [{"type": "organization", "value": "字节跳动"}, {"type": "email", "value": "support92@163.com"}]}
+{"id": "s083", "text": "客户反馈说新版本的导出功能比之前快了很多。", "entities": []}
+{"id": "s084", "text": "甲方（中国银行）委托乙方赵磊办理相关业务，联系邮箱 support6@example.cn。", "entities": [{"type": "organization", "value": "中国银行"}, {"type": "person_name", "value": "赵磊"}, {"type": "email", "value": "support6@example.cn"}]}
+{"id": "s085", "text": "我的车停在B区，车牌号 宁Q2GRN警，麻烦挪一下车。", "entities": [{"type": "license_plate", "value": "宁Q2GRN警"}]}
+{"id": "s086", "text": "投保人马云，身份证号 510104198305244477，银行卡号 4173942297730372，联系电话17305333885。", "entities": [{"type": "person_name", "value": "马云"}, {"type": "id_card_cn", "value": "510104198305244477"}, {"type": "bank_card", "value": "4173942297730372"}, {"type": "phone_cn", "value": "17305333885"}]}
+{"id": "s087", "text": "快递显示明天上午派送，家里记得留人签收。", "entities": []}
+{"id": "s088", "text": "物流单号 12345678901，预计明天到达。", "entities": []}
+{"id": "s089", "text": "帮我把 zhangwei_88@126.com 和 18362169761 更新到通讯录，备注写马云。", "entities": [{"type": "email", "value": "zhangwei_88@126.com"}, {"type": "phone_cn", "value": "18362169761"}, {"type": "person_name", "value": "马云"}]}
+{"id": "s090", "text": "我昨天在青岛丢了钱包，里面有身份证 65010220021105956X 和银行卡 62122640995816952。", "entities": [{"type": "location", "value": "青岛"}, {"type": "id_card_cn", "value": "65010220021105956X"}, {"type": "bank_card", "value": "62122640995816952"}]}
+{"id": "s091", "text": "本合同由招商银行与马云签订，履行地点为南宁。", "entities": [{"type": "organization", "value": "招商银行"}, {"type": "person_name", "value": "马云"}, {"type": "location", "value": "南宁"}]}
+{"id": "s092", "text": "付款金额 ¥12,800.00，请于月底前结清。", "entities": []}
+{"id": "s093", "text": "备用联系方式（15358389295），工作日接听。", "entities": [{"type": "phone_cn", "value": "15358389295"}]}
+{"id": "s094", "text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话18631837882。", "entities": [{"type": "person_name", "value": "刘洋"}, {"type": "organization", "value": "中山大学"}, {"type": "location", "value": "浙江省"}, {"type": "phone_cn", "value": "18631837882"}]}
+{"id": "s095", "text": "储值卡号 1234567890123456 暂不支持绑定。", "entities": []}
+{"id": "s096", "text": "理赔申请：被保险人成龙，就诊地点厦门，回访电话15663698010。", "entities": [{"type": "person_name", "value": "成龙"}, {"type": "location", "value": "厦门"}, {"type": "phone_cn", "value": "15663698010"}]}
+{"id": "s097", "text": "乙方联系人：李四，联系电话：15995478610，通讯地址：沈阳。", "entities": [{"type": "person_name", "value": "李四"}, {"type": "phone_cn", "value": "15995478610"}, {"type": "location", "value": "沈阳"}]}
+{"id": "s098", "text": "退款请打到这张卡：6222620166274110546。", "entities": [{"type": "bank_card", "value": "6222620166274110546"}]}
+{"id": "s099", "text": "请核对两个车牌：豫HD88702 和 黑CF30773，都是胡歌名下的。", "entities": [{"type": "license_plate", "value": "豫HD88702"}, {"type": "license_plate", "value": "黑CF30773"}, {"type": "person_name", "value": "胡歌"}]}
+{"id": "s100", "text": "我下周要去石家庄出差，有急事打17141109000。", "entities": [{"type": "location", "value": "石家庄"}, {"type": "phone_cn", "value": "17141109000"}]}
+{"id": "s101", "text": "这份证明需要农业银行盖章后才能生效。", "entities": [{"type": "organization", "value": "农业银行"}]}
+{"id": "s102", "text": "发到 lina.dev87@example.com 就行，记住是 lina.dev87@example.com。", "entities": [{"type": "email", "value": "lina.dev87@example.com"}]}
+{"id": "s103", "text": "本次培训由北京大学主办，地点另行通知。", "entities": [{"type": "organization", "value": "北京大学"}]}
+{"id": "s104", "text": "籍贯：广州，现居住地：广西，联系电话：17305333885。", "entities": [{"type": "location", "value": "广州"}, {"type": "location", "value": "广西"}, {"type": "phone_cn", "value": "17305333885"}]}
+{"id": "s105", "text": "内部工单号 10086123456，已转交二线处理。", "entities": []}
+{"id": "s106", "text": "身份证号 110101198006150080 的校验位似乎不对，请重新核对。", "entities": []}
+{"id": "s107", "text": "发票代码 044031900111，请核对。", "entities": []}
+{"id": "s108", "text": "本次更新修复了三个已知问题，并优化了页面加载速度。", "entities": []}
+{"id": "s109", "text": "用户填写的邮箱 zhangsan#example.com 格式不正确，请重新输入。", "entities": []}
+{"id": "s110", "text": "我是王健林，再说一遍，我叫王健林，电话17375090386，电话是17375090386。", "entities": [{"type": "person_name", "value": "王健林"}, {"type": "phone_cn", "value": "17375090386"}]}
+{"id": "s111", "text": "客户提供的收款卡号是 62170015660625551，财务已复核。", "entities": [{"type": "bank_card", "value": "62170015660625551"}]}
+{"id": "s112", "text": "签约主体：兴业银行；法定代表人：李四；联系电话：17141109000。", "entities": [{"type": "organization", "value": "兴业银行"}, {"type": "person_name", "value": "李四"}, {"type": "phone_cn", "value": "17141109000"}]}
+{"id": "s113", "text": "福建省到南山区的差旅报销已提交，审批人是马云。", "entities": [{"type": "location", "value": "福建省"}, {"type": "location", "value": "南山区"}, {"type": "person_name", "value": "马云"}]}
+{"id": "s114", "text": "会议改到明天下午三点，地点在二楼会议室。", "entities": []}
+{"id": "s115", "text": "用户反映银行卡号 5384014189040427 扣款失败，联系人王伟，电话15663698010。", "entities": [{"type": "bank_card", "value": "5384014189040427"}, {"type": "person_name", "value": "王伟"}, {"type": "phone_cn", "value": "15663698010"}]}
+{"id": "s116", "text": "我下个月要去黑龙江省出差，帮我订一间酒店。", "entities": [{"type": "location", "value": "黑龙江省"}]}
+{"id": "s117", "text": "编号 京A1234567 的申请材料已退回。", "entities": []}
+{"id": "s118", "text": "这辆 川ED20960 已经连续三天停在同一个位置。", "entities": [{"type": "license_plate", "value": "川ED20960"}]}
+{"id": "s119", "text": "他老家在河北省，春节准备回去。", "entities": [{"type": "location", "value": "河北省"}]}
+{"id": "s120", "text": "开户需要身份证 120104199105259270 和银行卡 6228488355619044738。", "entities": [{"type": "id_card_cn", "value": "120104199105259270"}, {"type": "bank_card", "value": "6228488355619044738"}]}
+{"id": "s121", "text": "测试数据：110101199013071234（月份不合法）。", "entities": []}
+{"id": "s122", "text": "如需对账，请将账单发送至lina.dev87@example.com。", "entities": [{"type": "email", "value": "lina.dev87@example.com"}]}
+{"id": "s123", "text": "这封邮件抄送给杨帆（yangfan37@outlook.com）和兴业银行的对接人。", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "email", "value": "yangfan37@outlook.com"}, {"type": "organization", "value": "兴业银行"}]}
+{"id": "s124", "text": "周杰伦今天请假一天，工作已交接给同事。", "entities": [{"type": "person_name", "value": "周杰伦"}]}
+{"id": "s125", "text": "序列号 138123456789，请妥善保管。", "entities": []}
+{"id": "s126", "text": "工资卡号：62122685275878123，请核对后打款。", "entities": [{"type": "bank_card", "value": "62122685275878123"}]}
+{"id": "s127", "text": "服务器磁盘空间不足，运维同事正在清理临时文件。", "entities": []}
+{"id": "s128", "text": "请把简历发到liuyang.work@qq.com谢谢，注明应聘岗位。", "entities": [{"type": "email", "value": "liuyang.work@qq.com"}]}
+{"id": "s129", "text": "实名认证信息：姓名已核对，身份证号：31010119890825933X。", "entities": [{"type": "id_card_cn", "value": "31010119890825933X"}]}
+{"id": "s130", "text": "工单：用户上传的身份证号码 500103196812059877 校验不通过，请重新提交。", "entities": [{"type": "id_card_cn", "value": "500103196812059877"}]}
+{"id": "s131", "text": "yangfan37@outlook.com 这个邮箱已经停用了，请更换。", "entities": [{"type": "email", "value": "yangfan37@outlook.com"}]}
+{"id": "s132", "text": "入住登记需要身份证号 44030520000916309X，联系电话13555201257。", "entities": [{"type": "id_card_cn", "value": "44030520000916309X"}, {"type": "phone_cn", "value": "13555201257"}]}
+{"id": "s133", "text": "工单记录：用户邮箱 finance36@126.com，注册后一直收不到验证邮件。", "entities": [{"type": "email", "value": "finance36@126.com"}]}
+{"id": "s134", "text": "客服工单：客户反馈无法登录，联系电话 17777591454。", "entities": [{"type": "phone_cn", "value": "17777591454"}]}
+{"id": "s135", "text": "【快递】您的包裹已到驿站，有问题请联系15752411516。", "entities": [{"type": "phone_cn", "value": "15752411516"}]}
+{"id": "s136", "text": "支付宝账号：chenchen@qq.com，直接转账就行。", "entities": [{"type": "email", "value": "chenchen@qq.com"}]}
+{"id": "s137", "text": "旧卡号 622202123456789 已经停用。", "entities": []}
+{"id": "s138", "text": "请把资料发给王芳，邮箱是 zhaopin96@163.com。", "entities": [{"type": "person_name", "value": "王芳"}, {"type": "email", "value": "zhaopin96@163.com"}]}
+{"id": "s139", "text": "车辆年检提醒：晋NW23MH 的年检将在下个月到期。", "entities": [{"type": "license_plate", "value": "晋NW23MH"}]}
+{"id": "s140", "text": "保安说川TZC3S1挡在消防通道了，请尽快移走。", "entities": [{"type": "license_plate", "value": "川TZC3S1"}]}
+{"id": "s141", "text": "验证码 1381234567，五分钟内有效。", "entities": []}
+{"id": "s142", "text": "客户陈静的邮箱是 kefu@126.com，请把合同和发票都发过去。", "entities": [{"type": "person_name", "value": "陈静"}, {"type": "email", "value": "kefu@126.com"}]}
+{"id": "s143", "text": "他的社保一直由人民银行代缴。", "entities": [{"type": "organization", "value": "人民银行"}]}
+{"id": "s144", "text": "报销打款账户：6226093776313231。", "entities": [{"type": "bank_card", "value": "6226093776313231"}]}
+{"id": "s145", "text": "请把王芳的身份证号 330102199708017496 和手机号17305333885补充到档案里。", "entities": [{"type": "person_name", "value": "王芳"}, {"type": "id_card_cn", "value": "330102199708017496"}, {"type": "phone_cn", "value": "17305333885"}]}
+{"id": "s146", "text": "卡号 1234567812345670 校验通过但前缀不符合规则。", "entities": []}
+{"id": "s147", "text": "2023-12-15 14:30 的会议已取消，请知悉。", "entities": []}
+{"id": "s148", "text": "请大家在周五下班前填好考勤表，谢谢配合。", "entities": []}
+{"id": "s149", "text": "请把李娜的邮箱zhaopin96@163.com更新到系统里。", "entities": [{"type": "person_name", "value": "李娜"}, {"type": "email", "value": "zhaopin96@163.com"}]}
+{"id": "s150", "text": "辽宁省这边的仓库已经满了，需要临时租用新仓。", "entities": [{"type": "location", "value": "辽宁省"}]}
+{"id": "s151", "text": "推荐人杨帆，任职于浙江大学，手机17897064910。", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "organization", "value": "浙江大学"}, {"type": "phone_cn", "value": "17897064910"}]}
+{"id": "s152", "text": "沪O12345 是测试用的假车牌。", "entities": []}
+{"id": "s153", "text": "发货联系人改成陈晨，电话15995478610，地址还是重庆。", "entities": [{"type": "person_name", "value": "陈晨"}, {"type": "phone_cn", "value": "15995478610"}, {"type": "location", "value": "重庆"}]}
+{"id": "s154", "text": "我的邮箱是 lina.dev87@example.com，发票开好后发我一份。", "entities": [{"type": "email", "value": "lina.dev87@example.com"}]}
+{"id": "s155", "text": "工资卡是工商银行发的，卡号 6217008820271442698。", "entities": [{"type": "organization", "value": "工商银行"}, {"type": "bank_card", "value": "6217008820271442698"}]}
+{"id": "s156", "text": "17375090386 这个号码一直打不通，麻烦核实一下。", "entities": [{"type": "phone_cn", "value": "17375090386"}]}
+{"id": "s157", "text": "请核对身份证号 230103199312164484 是否填写正确。", "entities": [{"type": "id_card_cn", "value": "230103199312164484"}]}
+{"id": "s158", "text": "这个需求优先级不高，可以排到下个迭代再做。", "entities": []}
+{"id": "s159", "text": "如果验证码收不到，可以先检查短信拦截记录。", "entities": []}
+{"id": "s160", "text": "订单编号：20231215001，请在七天内完成支付。", "entities": []}
+{"id": "s161", "text": "这个版本预计周五上线，测试报告已经发到群里了。", "entities": []}
+{"id": "s162", "text": "报销金额为 1280 元，超出标准的部分需要说明原因。", "entities": []}

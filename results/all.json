@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "config": "all",
+    "enabled_rules": [
+      "email",
+      "id_card_cn",
+      "bank_card",
+      "license_plate",
+      "phone_cn",
+      "person_name",
+      "organization",
+      "location"
+    ],
+    "dataset_size": 162,
+    "negative_samples": 53,
+    "gold_entities": 220,
+    "dataset": "data/dataset.jsonl",
+    "dataset_sha256": "13b8bf66ff07255fe347d7655af48e8373a85c3c016d35a4b0b7abe4416e08f0",
+    "generated_at": "2026-12-22T12:51:34Z"
+  },
+  "overall": {
+    "rule": "micro",
+    "gold": 220,
+    "tp": 215,
+    "fp": 4,
+    "fn": 5,
+    "precision": 0.9817351598173516,
+    "recall": 0.9772727272727273,
+    "f1": 0.979498861047836
+  },
+  "per_type": {
+    "phone_cn": {
+      "rule": "phone_cn",
+      "gold": 45,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "email": {
+      "rule": "email",
+      "gold": 24,
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "id_card_cn": {
+      "rule": "id_card_cn",
+      "gold": 16,
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bank_card": {
+      "rule": "bank_card",
+      "gold": 15,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "license_plate": {
+      "rule": "license_plate",
+      "gold": 13,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "person_name": {
+      "rule": "person_name",
+      "gold": 58,
+      "tp": 56,
+      "fp": 3,
+      "fn": 2,
+      "precision": 0.9491525423728814,
+      "recall": 0.9655172413793104,
+      "f1": 0.9572649572649573
+    },
+    "organization": {
+      "rule": "organization",
+      "gold": 17,
+      "tp": 14,
+      "fp": 0,
+      "fn": 3,
+      "precision": 1.0,
+      "recall": 0.8235294117647058,
+      "f1": 0.9032258064516129
+    },
+    "location": {
+      "rule": "location",
+      "gold": 32,
+      "tp": 32,
+      "fp": 1,
+      "fn": 0,
+      "precision": 0.9696969696969697,
+      "recall": 1.0,
+      "f1": 0.9846153846153847
+    }
+  },
+  "over_masked": {
+    "total": 4,
+    "by_rule": {
+      "person_name": 3,
+      "location": 1
+    }
+  },
+  "errors": {
+    "false_negatives": [
+      {
+        "sample_id": "s036",
+        "type": "organization",
+        "value": "平安银行",
+        "text": "他在平安银行办理了贷款，手机号 16654757287。",
+        "masked_text": "他在平安银行办理了贷款，手机号 [PHONE_1]。"
+      },
+      {
+        "sample_id": "s060",
+        "type": "person_name",
+        "value": "张三",
+        "text": "请把沪CXDDGL的违章记录和车主张三的联系电话15752411516发给我。",
+        "masked_text": "请把[PLATE_1]的违章记录和车主张三的联系电话[PHONE_1]发给我。"
+      },
+      {
+        "sample_id": "s082",
+        "type": "organization",
+        "value": "字节跳动",
+        "text": "我投了字节跳动的简历，邮箱是 support92@163.com，麻烦看一下。",
+        "masked_text": "我投了字节跳动的简历，邮箱是 [EMAIL_1]，麻烦看一下。"
+      },
+      {
+        "sample_id": "s099",
+        "type": "person_name",
+        "value": "胡歌",
+        "text": "请核对两个车牌：豫HD88702 和 黑CF30773，都是胡歌名下的。",
+        "masked_text": "请核对两个车牌：[PLATE_1] 和 [PLATE_2]，都是胡歌名下的。"
+      },
+      {
+        "sample_id": "s155",
+        "type": "organization",
+        "value": "工商银行",
+        "text": "工资卡是工商银行发的，卡号 6217008820271442698。",
+        "masked_text": "工资卡是工商银行发的，卡号 [BANK_CARD_1]。"
+      }
+    ],
+    "false_positives": [
+      {
+        "sample_id": "s066",
+        "placeholder": "[PERSON_1]",
+        "value": "张卡",
+        "rule": "person_name",
+        "text": "这张卡的卡号是 4291523011040434，额度已经调整。",
+        "masked_text": "这[PERSON_1]的卡号是 [BANK_CARD_1]，额度已经调整。"
+      },
+      {
+        "sample_id": "s074",
+        "placeholder": "[PERSON_2]",
+        "value": "和雷军",
+        "rule": "person_name",
+        "text": "订单联系人窦佳乐（18719118876）和雷军（17375090386）。",
+        "masked_text": "订单联系人[PERSON_1]（[PHONE_1]）[PERSON_2]（[PHONE_2]）。"
+      },
+      {
+        "sample_id": "s098",
+        "placeholder": "[PERSON_1]",
+        "value": "张卡",
+        "rule": "person_name",
+        "text": "退款请打到这张卡：6222620166274110546。",
+        "masked_text": "退款请打到这[PERSON_1]：[BANK_CARD_1]。"
+      },
+      {
+        "sample_id": "s150",
+        "placeholder": "[LOCATION_2]",
+        "value": "新仓",
+        "rule": "location",
+        "text": "辽宁省这边的仓库已经满了，需要临时租用新仓。",
+        "masked_text": "[LOCATION_1]这边的仓库已经满了，需要临时租用[LOCATION_2]。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,868 @@
+{
+  "meta": {
+    "config": "regex",
+    "enabled_rules": [
+      "email",
+      "id_card_cn",
+      "bank_card",
+      "license_plate",
+      "phone_cn"
+    ],
+    "dataset_size": 162,
+    "negative_samples": 53,
+    "gold_entities": 220,
+    "dataset": "data/dataset.jsonl",
+    "dataset_sha256": "13b8bf66ff07255fe347d7655af48e8373a85c3c016d35a4b0b7abe4416e08f0",
+    "generated_at": "2026-12-22T12:51:34Z"
+  },
+  "overall": {
+    "rule": "micro",
+    "gold": 220,
+    "tp": 113,
+    "fp": 0,
+    "fn": 107,
+    "precision": 1.0,
+    "recall": 0.5136363636363637,
+    "f1": 0.6786786786786787
+  },
+  "per_type": {
+    "phone_cn": {
+      "rule": "phone_cn",
+      "gold": 45,
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "email": {
+      "rule": "email",
+      "gold": 24,
+      "tp": 24,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "id_card_cn": {
+      "rule": "id_card_cn",
+      "gold": 16,
+      "tp": 16,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "bank_card": {
+      "rule": "bank_card",
+      "gold": 15,
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "license_plate": {
+      "rule": "license_plate",
+      "gold": 13,
+      "tp": 13,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "person_name": {
+      "rule": "person_name",
+      "gold": 58,
+      "tp": 0,
+      "fp": 0,
+      "fn": 58,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "organization": {
+      "rule": "organization",
+      "gold": 17,
+      "tp": 0,
+      "fp": 0,
+      "fn": 17,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    },
+    "location": {
+      "rule": "location",
+      "gold": 32,
+      "tp": 0,
+      "fp": 0,
+      "fn": 32,
+      "precision": null,
+      "recall": 0.0,
+      "f1": null
+    }
+  },
+  "over_masked": {
+    "total": 0,
+    "by_rule": {}
+  },
+  "errors": {
+    "false_negatives": [
+      {
+        "sample_id": "s001",
+        "type": "person_name",
+        "value": "陈静",
+        "text": "已登记陈静的邮箱 wangfang_hr@outlook.com 和手机15100884287，稍后发送确认函。",
+        "masked_text": "已登记陈静的邮箱 [EMAIL_1] 和手机[PHONE_1]，稍后发送确认函。"
+      },
+      {
+        "sample_id": "s005",
+        "type": "location",
+        "value": "南山区",
+        "text": "我明天从南山区飞宁波，把陈静的电话15100884287发我一下。",
+        "masked_text": "我明天从南山区飞宁波，把陈静的电话[PHONE_1]发我一下。"
+      },
+      {
+        "sample_id": "s005",
+        "type": "location",
+        "value": "宁波",
+        "text": "我明天从南山区飞宁波，把陈静的电话15100884287发我一下。",
+        "masked_text": "我明天从南山区飞宁波，把陈静的电话[PHONE_1]发我一下。"
+      },
+      {
+        "sample_id": "s005",
+        "type": "person_name",
+        "value": "陈静",
+        "text": "我明天从南山区飞宁波，把陈静的电话15100884287发我一下。",
+        "masked_text": "我明天从南山区飞宁波，把陈静的电话[PHONE_1]发我一下。"
+      },
+      {
+        "sample_id": "s007",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "新员工杨帆的入职材料：身份证号 440106198906289384，银行卡号 6226093776313231，手机15100884287。",
+        "masked_text": "新员工杨帆的入职材料：身份证号 [ID_CARD_1]，银行卡号 [BANK_CARD_1]，手机[PHONE_1]。"
+      },
+      {
+        "sample_id": "s010",
+        "type": "location",
+        "value": "辽宁省",
+        "text": "你在辽宁省吗？刘德华说今天下午过来找你，电话16683714319。",
+        "masked_text": "你在辽宁省吗？刘德华说今天下午过来找你，电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s010",
+        "type": "person_name",
+        "value": "刘德华",
+        "text": "你在辽宁省吗？刘德华说今天下午过来找你，电话16683714319。",
+        "masked_text": "你在辽宁省吗？刘德华说今天下午过来找你，电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s014",
+        "type": "person_name",
+        "value": "陈晨",
+        "text": "寄件人陈晨从重庆寄往广州，联系电话15663698010。",
+        "masked_text": "寄件人陈晨从重庆寄往广州，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s014",
+        "type": "location",
+        "value": "重庆",
+        "text": "寄件人陈晨从重庆寄往广州，联系电话15663698010。",
+        "masked_text": "寄件人陈晨从重庆寄往广州，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s014",
+        "type": "location",
+        "value": "广州",
+        "text": "寄件人陈晨从重庆寄往广州，联系电话15663698010。",
+        "masked_text": "寄件人陈晨从重庆寄往广州，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s015",
+        "type": "person_name",
+        "value": "张伟",
+        "text": "姓名：张伟，电话：17305333885，邮箱：liuyang@qq.com。",
+        "masked_text": "姓名：张伟，电话：[PHONE_1]，邮箱：[EMAIL_1]。"
+      },
+      {
+        "sample_id": "s016",
+        "type": "organization",
+        "value": "中国移动",
+        "text": "发票抬头：中国移动，税号已备案，收件邮箱 wangwei35@qq.com。",
+        "masked_text": "发票抬头：中国移动，税号已备案，收件邮箱 [EMAIL_1]。"
+      },
+      {
+        "sample_id": "s017",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "收件人杨帆，手机18311080707，寄往西宁。",
+        "masked_text": "收件人杨帆，手机[PHONE_1]，寄往西宁。"
+      },
+      {
+        "sample_id": "s017",
+        "type": "location",
+        "value": "西宁",
+        "text": "收件人杨帆，手机18311080707，寄往西宁。",
+        "masked_text": "收件人杨帆，手机[PHONE_1]，寄往西宁。"
+      },
+      {
+        "sample_id": "s021",
+        "type": "person_name",
+        "value": "张敏",
+        "text": "参会人员：张敏、张三、杨帆，会议地点西湖区。",
+        "masked_text": "参会人员：张敏、张三、杨帆，会议地点西湖区。"
+      },
+      {
+        "sample_id": "s021",
+        "type": "person_name",
+        "value": "张三",
+        "text": "参会人员：张敏、张三、杨帆，会议地点西湖区。",
+        "masked_text": "参会人员：张敏、张三、杨帆，会议地点西湖区。"
+      },
+      {
+        "sample_id": "s021",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "参会人员：张敏、张三、杨帆，会议地点西湖区。",
+        "masked_text": "参会人员：张敏、张三、杨帆，会议地点西湖区。"
+      },
+      {
+        "sample_id": "s021",
+        "type": "location",
+        "value": "西湖区",
+        "text": "参会人员：张敏、张三、杨帆，会议地点西湖区。",
+        "masked_text": "参会人员：张敏、张三、杨帆，会议地点西湖区。"
+      },
+      {
+        "sample_id": "s022",
+        "type": "person_name",
+        "value": "丁磊",
+        "text": "请丁磊核对一下，回电号码15663698010，谢谢。",
+        "masked_text": "请丁磊核对一下，回电号码[PHONE_1]，谢谢。"
+      },
+      {
+        "sample_id": "s029",
+        "type": "person_name",
+        "value": "张敏",
+        "text": "简历筛选通过：张敏，应聘后端开发工程师。",
+        "masked_text": "简历筛选通过：张敏，应聘后端开发工程师。"
+      },
+      {
+        "sample_id": "s031",
+        "type": "person_name",
+        "value": "马云",
+        "text": "马云，我手机快没电了，有事打17897064910，或者发邮件到 hr.team84@qq.com。",
+        "masked_text": "马云，我手机快没电了，有事打[PHONE_1]，或者发邮件到 [EMAIL_1]。"
+      },
+      {
+        "sample_id": "s033",
+        "type": "person_name",
+        "value": "马化腾",
+        "text": "【马化腾】已提交工单，手机15995478610。",
+        "masked_text": "【马化腾】已提交工单，手机[PHONE_1]。"
+      },
+      {
+        "sample_id": "s036",
+        "type": "organization",
+        "value": "平安银行",
+        "text": "他在平安银行办理了贷款，手机号 16654757287。",
+        "masked_text": "他在平安银行办理了贷款，手机号 [PHONE_1]。"
+      },
+      {
+        "sample_id": "s038",
+        "type": "organization",
+        "value": "华为公司",
+        "text": "请把发票抬头开成华为公司。",
+        "masked_text": "请把发票抬头开成华为公司。"
+      },
+      {
+        "sample_id": "s039",
+        "type": "person_name",
+        "value": "董明珠",
+        "text": "客户董明珠和王伟都住在华东，电话分别是18719118876和18694122467。",
+        "masked_text": "客户董明珠和王伟都住在华东，电话分别是[PHONE_1]和[PHONE_2]。"
+      },
+      {
+        "sample_id": "s039",
+        "type": "person_name",
+        "value": "王伟",
+        "text": "客户董明珠和王伟都住在华东，电话分别是18719118876和18694122467。",
+        "masked_text": "客户董明珠和王伟都住在华东，电话分别是[PHONE_1]和[PHONE_2]。"
+      },
+      {
+        "sample_id": "s039",
+        "type": "location",
+        "value": "华东",
+        "text": "客户董明珠和王伟都住在华东，电话分别是18719118876和18694122467。",
+        "masked_text": "客户董明珠和王伟都住在华东，电话分别是[PHONE_1]和[PHONE_2]。"
+      },
+      {
+        "sample_id": "s040",
+        "type": "person_name",
+        "value": "李彦宏",
+        "text": "工单记录：用户李彦宏，手机号18311080707，所在城市山西省。",
+        "masked_text": "工单记录：用户李彦宏，手机号[PHONE_1]，所在城市山西省。"
+      },
+      {
+        "sample_id": "s040",
+        "type": "location",
+        "value": "山西省",
+        "text": "工单记录：用户李彦宏，手机号18311080707，所在城市山西省。",
+        "masked_text": "工单记录：用户李彦宏，手机号[PHONE_1]，所在城市山西省。"
+      },
+      {
+        "sample_id": "s041",
+        "type": "person_name",
+        "value": "王健林",
+        "text": "客户王健林（电话18719118876）要求把发票寄到河北省。",
+        "masked_text": "客户王健林（电话[PHONE_1]）要求把发票寄到河北省。"
+      },
+      {
+        "sample_id": "s041",
+        "type": "location",
+        "value": "河北省",
+        "text": "客户王健林（电话18719118876）要求把发票寄到河北省。",
+        "masked_text": "客户王健林（电话[PHONE_1]）要求把发票寄到河北省。"
+      },
+      {
+        "sample_id": "s046",
+        "type": "location",
+        "value": "广东省",
+        "text": "交警通知：晋SD53121在广东省有违章，请联系车主王健林。",
+        "masked_text": "交警通知：[PLATE_1]在广东省有违章，请联系车主王健林。"
+      },
+      {
+        "sample_id": "s046",
+        "type": "person_name",
+        "value": "王健林",
+        "text": "交警通知：晋SD53121在广东省有违章，请联系车主王健林。",
+        "masked_text": "交警通知：[PLATE_1]在广东省有违章，请联系车主王健林。"
+      },
+      {
+        "sample_id": "s047",
+        "type": "person_name",
+        "value": "马云",
+        "text": "停车场月卡续费：车牌 豫TD58120，车主马云，电话15303918097。",
+        "masked_text": "停车场月卡续费：车牌 [PLATE_1]，车主马云，电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s048",
+        "type": "person_name",
+        "value": "黄晓明",
+        "text": "客户黄晓明的身份证号是 110101199208271482，手机号15995478610，请尽快完成实名审核。",
+        "masked_text": "客户黄晓明的身份证号是 [ID_CARD_1]，手机号[PHONE_1]，请尽快完成实名审核。"
+      },
+      {
+        "sample_id": "s050",
+        "type": "person_name",
+        "value": "马化腾",
+        "text": "账户持有人马化腾，卡号6217008820271442698，开户网点在兰州。",
+        "masked_text": "账户持有人马化腾，卡号[BANK_CARD_1]，开户网点在兰州。"
+      },
+      {
+        "sample_id": "s050",
+        "type": "location",
+        "value": "兰州",
+        "text": "账户持有人马化腾，卡号6217008820271442698，开户网点在兰州。",
+        "masked_text": "账户持有人马化腾，卡号[BANK_CARD_1]，开户网点在兰州。"
+      },
+      {
+        "sample_id": "s051",
+        "type": "location",
+        "value": "成都",
+        "text": "这批货先发到成都，剩下的下周再发。",
+        "masked_text": "这批货先发到成都，剩下的下周再发。"
+      },
+      {
+        "sample_id": "s052",
+        "type": "organization",
+        "value": "北京大学",
+        "text": "我毕业于北京大学，专业是计算机科学与技术。",
+        "masked_text": "我毕业于北京大学，专业是计算机科学与技术。"
+      },
+      {
+        "sample_id": "s053",
+        "type": "person_name",
+        "value": "成龙",
+        "text": "项目负责人是成龙，有问题可以直接找他。",
+        "masked_text": "项目负责人是成龙，有问题可以直接找他。"
+      },
+      {
+        "sample_id": "s054",
+        "type": "person_name",
+        "value": "周杰伦",
+        "text": "付款账户：户名周杰伦，卡号621226274547316044，开户行人民银行。",
+        "masked_text": "付款账户：户名周杰伦，卡号[BANK_CARD_1]，开户行人民银行。"
+      },
+      {
+        "sample_id": "s054",
+        "type": "organization",
+        "value": "人民银行",
+        "text": "付款账户：户名周杰伦，卡号621226274547316044，开户行人民银行。",
+        "masked_text": "付款账户：户名周杰伦，卡号[BANK_CARD_1]，开户行人民银行。"
+      },
+      {
+        "sample_id": "s055",
+        "type": "person_name",
+        "value": "董明珠",
+        "text": "请把这份材料转交给董明珠。",
+        "masked_text": "请把这份材料转交给董明珠。"
+      },
+      {
+        "sample_id": "s056",
+        "type": "location",
+        "value": "呼和浩特",
+        "text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。",
+        "masked_text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。"
+      },
+      {
+        "sample_id": "s056",
+        "type": "location",
+        "value": "华北",
+        "text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。",
+        "masked_text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。"
+      },
+      {
+        "sample_id": "s056",
+        "type": "location",
+        "value": "西藏",
+        "text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。",
+        "masked_text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。"
+      },
+      {
+        "sample_id": "s056",
+        "type": "person_name",
+        "value": "陈静",
+        "text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。",
+        "masked_text": "呼和浩特、华北和西藏三个城市都有我们的仓库，负责人是陈静。"
+      },
+      {
+        "sample_id": "s057",
+        "type": "organization",
+        "value": "中国工商银行",
+        "text": "我们和中国工商银行签了三年的技术服务合同。",
+        "masked_text": "我们和中国工商银行签了三年的技术服务合同。"
+      },
+      {
+        "sample_id": "s059",
+        "type": "person_name",
+        "value": "胡歌",
+        "text": "会议纪要：由胡歌跟进客户反馈问题。",
+        "masked_text": "会议纪要：由胡歌跟进客户反馈问题。"
+      },
+      {
+        "sample_id": "s060",
+        "type": "person_name",
+        "value": "张三",
+        "text": "请把沪CXDDGL的违章记录和车主张三的联系电话15752411516发给我。",
+        "masked_text": "请把[PLATE_1]的违章记录和车主张三的联系电话[PHONE_1]发给我。"
+      },
+      {
+        "sample_id": "s061",
+        "type": "location",
+        "value": "武汉",
+        "text": "请把会议地点改到武汉。",
+        "masked_text": "请把会议地点改到武汉。"
+      },
+      {
+        "sample_id": "s062",
+        "type": "person_name",
+        "value": "王伟",
+        "text": "王伟 | 电话：15358389295 | 邮箱：yangfan@outlook.com",
+        "masked_text": "王伟 | 电话：[PHONE_1] | 邮箱：[EMAIL_1]"
+      },
+      {
+        "sample_id": "s069",
+        "type": "person_name",
+        "value": "林峰",
+        "text": "林峰15303918097",
+        "masked_text": "林峰[PHONE_1]"
+      },
+      {
+        "sample_id": "s070",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "杨帆，电话17712592731，邮箱 contact@example.cn",
+        "masked_text": "杨帆，电话[PHONE_1]，邮箱 [EMAIL_1]"
+      },
+      {
+        "sample_id": "s074",
+        "type": "person_name",
+        "value": "窦佳乐",
+        "text": "订单联系人窦佳乐（18719118876）和雷军（17375090386）。",
+        "masked_text": "订单联系人窦佳乐（[PHONE_1]）和雷军（[PHONE_2]）。"
+      },
+      {
+        "sample_id": "s074",
+        "type": "person_name",
+        "value": "雷军",
+        "text": "订单联系人窦佳乐（18719118876）和雷军（17375090386）。",
+        "masked_text": "订单联系人窦佳乐（[PHONE_1]）和雷军（[PHONE_2]）。"
+      },
+      {
+        "sample_id": "s075",
+        "type": "person_name",
+        "value": "胡歌",
+        "text": "联系人：胡歌；电话：15989416756；邮箱：wangfang_hr28@163.com；地址：太原。",
+        "masked_text": "联系人：胡歌；电话：[PHONE_1]；邮箱：[EMAIL_1]；地址：太原。"
+      },
+      {
+        "sample_id": "s075",
+        "type": "location",
+        "value": "太原",
+        "text": "联系人：胡歌；电话：15989416756；邮箱：wangfang_hr28@163.com；地址：太原。",
+        "masked_text": "联系人：胡歌；电话：[PHONE_1]；邮箱：[EMAIL_1]；地址：太原。"
+      },
+      {
+        "sample_id": "s076",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "请杨帆和李四把身份证号 500103196812059877、120104198511198245 发给我。",
+        "masked_text": "请杨帆和李四把身份证号 [ID_CARD_1]、[ID_CARD_2] 发给我。"
+      },
+      {
+        "sample_id": "s076",
+        "type": "person_name",
+        "value": "李四",
+        "text": "请杨帆和李四把身份证号 500103196812059877、120104198511198245 发给我。",
+        "masked_text": "请杨帆和李四把身份证号 [ID_CARD_1]、[ID_CARD_2] 发给我。"
+      },
+      {
+        "sample_id": "s077",
+        "type": "person_name",
+        "value": "胡歌",
+        "text": "客户胡歌来电反馈订单异常，联系电话17141109000，邮箱 wangwei35@qq.com。",
+        "masked_text": "客户胡歌来电反馈订单异常，联系电话[PHONE_1]，邮箱 [EMAIL_1]。"
+      },
+      {
+        "sample_id": "s081",
+        "type": "person_name",
+        "value": "刘芳",
+        "text": "刚收到短信，宁PD95388的停车费还没交，车主好像是刘芳。",
+        "masked_text": "刚收到短信，[PLATE_1]的停车费还没交，车主好像是刘芳。"
+      },
+      {
+        "sample_id": "s082",
+        "type": "organization",
+        "value": "字节跳动",
+        "text": "我投了字节跳动的简历，邮箱是 support92@163.com，麻烦看一下。",
+        "masked_text": "我投了字节跳动的简历，邮箱是 [EMAIL_1]，麻烦看一下。"
+      },
+      {
+        "sample_id": "s084",
+        "type": "organization",
+        "value": "中国银行",
+        "text": "甲方（中国银行）委托乙方赵磊办理相关业务，联系邮箱 support6@example.cn。",
+        "masked_text": "甲方（中国银行）委托乙方赵磊办理相关业务，联系邮箱 [EMAIL_1]。"
+      },
+      {
+        "sample_id": "s084",
+        "type": "person_name",
+        "value": "赵磊",
+        "text": "甲方（中国银行）委托乙方赵磊办理相关业务，联系邮箱 support6@example.cn。",
+        "masked_text": "甲方（中国银行）委托乙方赵磊办理相关业务，联系邮箱 [EMAIL_1]。"
+      },
+      {
+        "sample_id": "s086",
+        "type": "person_name",
+        "value": "马云",
+        "text": "投保人马云，身份证号 510104198305244477，银行卡号 4173942297730372，联系电话17305333885。",
+        "masked_text": "投保人马云，身份证号 [ID_CARD_1]，银行卡号 [BANK_CARD_1]，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s089",
+        "type": "person_name",
+        "value": "马云",
+        "text": "帮我把 zhangwei_88@126.com 和 18362169761 更新到通讯录，备注写马云。",
+        "masked_text": "帮我把 [EMAIL_1] 和 [PHONE_1] 更新到通讯录，备注写马云。"
+      },
+      {
+        "sample_id": "s090",
+        "type": "location",
+        "value": "青岛",
+        "text": "我昨天在青岛丢了钱包，里面有身份证 65010220021105956X 和银行卡 62122640995816952。",
+        "masked_text": "我昨天在青岛丢了钱包，里面有身份证 [ID_CARD_1] 和银行卡 [BANK_CARD_1]。"
+      },
+      {
+        "sample_id": "s091",
+        "type": "organization",
+        "value": "招商银行",
+        "text": "本合同由招商银行与马云签订，履行地点为南宁。",
+        "masked_text": "本合同由招商银行与马云签订，履行地点为南宁。"
+      },
+      {
+        "sample_id": "s091",
+        "type": "person_name",
+        "value": "马云",
+        "text": "本合同由招商银行与马云签订，履行地点为南宁。",
+        "masked_text": "本合同由招商银行与马云签订，履行地点为南宁。"
+      },
+      {
+        "sample_id": "s091",
+        "type": "location",
+        "value": "南宁",
+        "text": "本合同由招商银行与马云签订，履行地点为南宁。",
+        "masked_text": "本合同由招商银行与马云签订，履行地点为南宁。"
+      },
+      {
+        "sample_id": "s094",
+        "type": "person_name",
+        "value": "刘洋",
+        "text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话18631837882。",
+        "masked_text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s094",
+        "type": "organization",
+        "value": "中山大学",
+        "text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话18631837882。",
+        "masked_text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s094",
+        "type": "location",
+        "value": "浙江省",
+        "text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话18631837882。",
+        "masked_text": "候选人刘洋毕业于中山大学，目前在浙江省工作，联系电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s096",
+        "type": "person_name",
+        "value": "成龙",
+        "text": "理赔申请：被保险人成龙，就诊地点厦门，回访电话15663698010。",
+        "masked_text": "理赔申请：被保险人成龙，就诊地点厦门，回访电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s096",
+        "type": "location",
+        "value": "厦门",
+        "text": "理赔申请：被保险人成龙，就诊地点厦门，回访电话15663698010。",
+        "masked_text": "理赔申请：被保险人成龙，就诊地点厦门，回访电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s097",
+        "type": "person_name",
+        "value": "李四",
+        "text": "乙方联系人：李四，联系电话：15995478610，通讯地址：沈阳。",
+        "masked_text": "乙方联系人：李四，联系电话：[PHONE_1]，通讯地址：沈阳。"
+      },
+      {
+        "sample_id": "s097",
+        "type": "location",
+        "value": "沈阳",
+        "text": "乙方联系人：李四，联系电话：15995478610，通讯地址：沈阳。",
+        "masked_text": "乙方联系人：李四，联系电话：[PHONE_1]，通讯地址：沈阳。"
+      },
+      {
+        "sample_id": "s099",
+        "type": "person_name",
+        "value": "胡歌",
+        "text": "请核对两个车牌：豫HD88702 和 黑CF30773，都是胡歌名下的。",
+        "masked_text": "请核对两个车牌：[PLATE_1] 和 [PLATE_2]，都是胡歌名下的。"
+      },
+      {
+        "sample_id": "s100",
+        "type": "location",
+        "value": "石家庄",
+        "text": "我下周要去石家庄出差，有急事打17141109000。",
+        "masked_text": "我下周要去石家庄出差，有急事打[PHONE_1]。"
+      },
+      {
+        "sample_id": "s101",
+        "type": "organization",
+        "value": "农业银行",
+        "text": "这份证明需要农业银行盖章后才能生效。",
+        "masked_text": "这份证明需要农业银行盖章后才能生效。"
+      },
+      {
+        "sample_id": "s103",
+        "type": "organization",
+        "value": "北京大学",
+        "text": "本次培训由北京大学主办，地点另行通知。",
+        "masked_text": "本次培训由北京大学主办，地点另行通知。"
+      },
+      {
+        "sample_id": "s104",
+        "type": "location",
+        "value": "广州",
+        "text": "籍贯：广州，现居住地：广西，联系电话：17305333885。",
+        "masked_text": "籍贯：广州，现居住地：广西，联系电话：[PHONE_1]。"
+      },
+      {
+        "sample_id": "s104",
+        "type": "location",
+        "value": "广西",
+        "text": "籍贯：广州，现居住地：广西，联系电话：17305333885。",
+        "masked_text": "籍贯：广州，现居住地：广西，联系电话：[PHONE_1]。"
+      },
+      {
+        "sample_id": "s110",
+        "type": "person_name",
+        "value": "王健林",
+        "text": "我是王健林，再说一遍，我叫王健林，电话17375090386，电话是17375090386。",
+        "masked_text": "我是王健林，再说一遍，我叫王健林，电话[PHONE_1]，电话是[PHONE_1]。"
+      },
+      {
+        "sample_id": "s112",
+        "type": "organization",
+        "value": "兴业银行",
+        "text": "签约主体：兴业银行；法定代表人：李四；联系电话：17141109000。",
+        "masked_text": "签约主体：兴业银行；法定代表人：李四；联系电话：[PHONE_1]。"
+      },
+      {
+        "sample_id": "s112",
+        "type": "person_name",
+        "value": "李四",
+        "text": "签约主体：兴业银行；法定代表人：李四；联系电话：17141109000。",
+        "masked_text": "签约主体：兴业银行；法定代表人：李四；联系电话：[PHONE_1]。"
+      },
+      {
+        "sample_id": "s113",
+        "type": "location",
+        "value": "福建省",
+        "text": "福建省到南山区的差旅报销已提交，审批人是马云。",
+        "masked_text": "福建省到南山区的差旅报销已提交，审批人是马云。"
+      },
+      {
+        "sample_id": "s113",
+        "type": "location",
+        "value": "南山区",
+        "text": "福建省到南山区的差旅报销已提交，审批人是马云。",
+        "masked_text": "福建省到南山区的差旅报销已提交，审批人是马云。"
+      },
+      {
+        "sample_id": "s113",
+        "type": "person_name",
+        "value": "马云",
+        "text": "福建省到南山区的差旅报销已提交，审批人是马云。",
+        "masked_text": "福建省到南山区的差旅报销已提交，审批人是马云。"
+      },
+      {
+        "sample_id": "s115",
+        "type": "person_name",
+        "value": "王伟",
+        "text": "用户反映银行卡号 5384014189040427 扣款失败，联系人王伟，电话15663698010。",
+        "masked_text": "用户反映银行卡号 [BANK_CARD_1] 扣款失败，联系人王伟，电话[PHONE_1]。"
+      },
+      {
+        "sample_id": "s116",
+        "type": "location",
+        "value": "黑龙江省",
+        "text": "我下个月要去黑龙江省出差，帮我订一间酒店。",
+        "masked_text": "我下个月要去黑龙江省出差，帮我订一间酒店。"
+      },
+      {
+        "sample_id": "s119",
+        "type": "location",
+        "value": "河北省",
+        "text": "他老家在河北省，春节准备回去。",
+        "masked_text": "他老家在河北省，春节准备回去。"
+      },
+      {
+        "sample_id": "s123",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "这封邮件抄送给杨帆（yangfan37@outlook.com）和兴业银行的对接人。",
+        "masked_text": "这封邮件抄送给杨帆（[EMAIL_1]）和兴业银行的对接人。"
+      },
+      {
+        "sample_id": "s123",
+        "type": "organization",
+        "value": "兴业银行",
+        "text": "这封邮件抄送给杨帆（yangfan37@outlook.com）和兴业银行的对接人。",
+        "masked_text": "这封邮件抄送给杨帆（[EMAIL_1]）和兴业银行的对接人。"
+      },
+      {
+        "sample_id": "s124",
+        "type": "person_name",
+        "value": "周杰伦",
+        "text": "周杰伦今天请假一天，工作已交接给同事。",
+        "masked_text": "周杰伦今天请假一天，工作已交接给同事。"
+      },
+      {
+        "sample_id": "s138",
+        "type": "person_name",
+        "value": "王芳",
+        "text": "请把资料发给王芳，邮箱是 zhaopin96@163.com。",
+        "masked_text": "请把资料发给王芳，邮箱是 [EMAIL_1]。"
+      },
+      {
+        "sample_id": "s142",
+        "type": "person_name",
+        "value": "陈静",
+        "text": "客户陈静的邮箱是 kefu@126.com，请把合同和发票都发过去。",
+        "masked_text": "客户陈静的邮箱是 [EMAIL_1]，请把合同和发票都发过去。"
+      },
+      {
+        "sample_id": "s143",
+        "type": "organization",
+        "value": "人民银行",
+        "text": "他的社保一直由人民银行代缴。",
+        "masked_text": "他的社保一直由人民银行代缴。"
+      },
+      {
+        "sample_id": "s145",
+        "type": "person_name",
+        "value": "王芳",
+        "text": "请把王芳的身份证号 330102199708017496 和手机号17305333885补充到档案里。",
+        "masked_text": "请把王芳的身份证号 [ID_CARD_1] 和手机号[PHONE_1]补充到档案里。"
+      },
+      {
+        "sample_id": "s149",
+        "type": "person_name",
+        "value": "李娜",
+        "text": "请把李娜的邮箱zhaopin96@163.com更新到系统里。",
+        "masked_text": "请把李娜的邮箱[EMAIL_1]更新到系统里。"
+      },
+      {
+        "sample_id": "s150",
+        "type": "location",
+        "value": "辽宁省",
+        "text": "辽宁省这边的仓库已经满了，需要临时租用新仓。",
+        "masked_text": "辽宁省这边的仓库已经满了，需要临时租用新仓。"
+      },
+      {
+        "sample_id": "s151",
+        "type": "person_name",
+        "value": "杨帆",
+        "text": "推荐人杨帆，任职于浙江大学，手机17897064910。",
+        "masked_text": "推荐人杨帆，任职于浙江大学，手机[PHONE_1]。"
+      },
+      {
+        "sample_id": "s151",
+        "type": "organization",
+        "value": "浙江大学",
+        "text": "推荐人杨帆，任职于浙江大学，手机17897064910。",
+        "masked_text": "推荐人杨帆，任职于浙江大学，手机[PHONE_1]。"
+      },
+      {
+        "sample_id": "s153",
+        "type": "person_name",
+        "value": "陈晨",
+        "text": "发货联系人改成陈晨，电话15995478610，地址还是重庆。",
+        "masked_text": "发货联系人改成陈晨，电话[PHONE_1]，地址还是重庆。"
+      },
+      {
+        "sample_id": "s153",
+        "type": "location",
+        "value": "重庆",
+        "text": "发货联系人改成陈晨，电话15995478610，地址还是重庆。",
+        "masked_text": "发货联系人改成陈晨，电话[PHONE_1]，地址还是重庆。"
+      },
+      {
+        "sample_id": "s155",
+        "type": "organization",
+        "value": "工商银行",
+        "text": "工资卡是工商银行发的，卡号 6217008820271442698。",
+        "masked_text": "工资卡是工商银行发的，卡号 [BANK_CARD_1]。"
+      }
+    ],
+    "false_positives": []
+  }
+}
