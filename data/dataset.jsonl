@@ -71,7 +71,7 @@
 {"id": "s071", "text": "临时车牌 京I12345 无法识别。", "entities": []}
 {"id": "s072", "text": "身份证号500103196812059877，有效期至2030年5月。", "entities": [{"type": "id_card_cn", "value": "500103196812059877"}]}
 {"id": "s073", "text": "文档已经上传到共享目录，大家有空帮忙看一下格式。", "entities": []}
-{"id": "s074", "text": "订单联系人窦佳乐（18719118876）和雷军（17375090386）。", "entities": [{"type": "person_name", "value": "窦佳乐"}, {"type": "phone_cn", "value": "18719118876"}, {"type": "person_name", "value": "雷军"}, {"type": "phone_cn", "value": "17375090386"}]}
+{"id": "s074", "text": "订单联系人林晓东（18719118876）和雷军（17375090386）。", "entities": [{"type": "person_name", "value": "林晓东"}, {"type": "phone_cn", "value": "18719118876"}, {"type": "person_name", "value": "雷军"}, {"type": "phone_cn", "value": "17375090386"}]}
 {"id": "s075", "text": "联系人：胡歌；电话：15989416756；邮箱：wangfang_hr28@163.com；地址：太原。", "entities": [{"type": "person_name", "value": "胡歌"}, {"type": "phone_cn", "value": "15989416756"}, {"type": "email", "value": "wangfang_hr28@163.com"}, {"type": "location", "value": "太原"}]}
 {"id": "s076", "text": "请杨帆和李四把身份证号 500103196812059877、120104198511198245 发给我。", "entities": [{"type": "person_name", "value": "杨帆"}, {"type": "person_name", "value": "李四"}, {"type": "id_card_cn", "value": "500103196812059877"}, {"type": "id_card_cn", "value": "120104198511198245"}]}
 {"id": "s077", "text": "客户胡歌来电反馈订单异常，联系电话17141109000，邮箱 wangwei35@qq.com。", "entities": [{"type": "person_name", "value": "胡歌"}, {"type": "phone_cn", "value": "17141109000"}, {"type": "email", "value": "wangwei35@qq.com"}]}

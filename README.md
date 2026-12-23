@@ -1,14 +1,14 @@
 # pii-bench
 
-**一个可复现的中文 PII 脱敏评测集和指标脚本：用合成数据量化 [pii-gateway](../pii-gateway) 的漏检与误伤。**
+**一个可复现的中文 PII 脱敏评测集和指标脚本：用合成数据量化 [pii-gateway](https://github.com/PandouPower/pii-gateway) 的漏检与误伤。**
 
-作者：PandouPower（窦佳乐） · License: [MIT](LICENSE)
+作者：PandouPower · License: [MIT](LICENSE)
 
 ---
 
 ## 为什么做它
 
-[pii-gateway](../pii-gateway) 是一个面向中文 LLM 应用的脱敏网关，支持 5 个正则规则（手机号、邮箱、身份证、银行卡、车牌，其中身份证走 GB 11643 校验位、银行卡走 Luhn）和 3 个基于 jieba 词性标注的 NER 规则（人名 `nr`、机构 `nt`、地名 `ns`）。
+[pii-gateway](https://github.com/PandouPower/pii-gateway) 是一个面向中文 LLM 应用的脱敏网关，支持 5 个正则规则（手机号、邮箱、身份证、银行卡、车牌，其中身份证走 GB 11643 校验位、银行卡走 Luhn）和 3 个基于 jieba 词性标注的 NER 规则（人名 `nr`、机构 `nt`、地名 `ns`）。
 
 "能脱敏"不等于"脱得准"。没有量化指标时，很容易陷入两种自说自话：
 
@@ -25,7 +25,7 @@ pii-bench 用一份**固定 seed、可逐字节复现**的中文合成评测集�
 - 规模：**162 条**样本，**220 个** gold 实体
 - 正样本 109 条（每条 1–5 个实体，其中 57 条含 2 个及以上实体）；**负样本/边界样本 53 条（32.7%）**，`entities` 为空数组
 - 生成脚本：`data/generate_dataset.py`，`SEED = 20261222`，重复运行输出逐字节一致
-- 当前数据集 v1 sha256：`13b8bf66ff07255fe347d7655af48e8373a85c3c016d35a4b0b7abe4416e08f0`
+- 当前数据集 v1 sha256：`0ae70a9c20a085030495e8161374c975c84d409d5afac1d5309e2f9ca32fa952`
 
 ### 实体类型分布
 
@@ -131,9 +131,9 @@ python data/generate_dataset.py
 
 **运行环境与版本**
 
-- 运行日期：2026-12-22（结果 JSON 中 `generated_at` 为 `2026-12-22T12:49Z` 左右）
+- 运行日期：2026-12-23（结果 JSON 中 `generated_at` 为 `2026-12-23T12:04Z` 左右）
 - 评测对象：`pii-gateway` 本地 `main` 分支工作区（2026-12-22 20:49 +08:00 的快照，commit `bc36341`），`src/pii_gateway/masker.py` sha256 `7add804b5ffa00e4149854ad358d399f1d7ee68a9892021968251668fd96ca92`
-- 数据集：v1，162 条（负样本 53 条，gold 实体 220 个），sha256 `13b8bf66ff07255fe347d7655af48e8373a85c3c016d35a4b0b7abe4416e08f0`
+- 数据集：v1，162 条（负样本 53 条，gold 实体 220 个），sha256 `0ae70a9c20a085030495e8161374c975c84d409d5afac1d5309e2f9ca32fa952`
 - Python 3.13.14，jieba 0.42.1
 
 > pii-gateway 仍在开发中，`masker.py` 可能继续变化；下表只对应上面的文件哈希。重跑 `./run_benchmark.sh` 可得到当前代码的结果。
@@ -216,7 +216,7 @@ over_masked：4（person_name=3，location=1），分布在 4 条不同样本中
 | 规则 | 被误打码的原值（次数） | 样本与典型原文片段 | 说明 |
 | --- | --- | --- | --- |
 | person_name | 张卡（2） | s066 "这张卡的卡号是..."、s098 "退款请打到这张卡：..." | 上下文把"这张卡"切出 `nr` 词"张卡" |
-| person_name | 和雷军（1） | s074 "窦佳乐（...）和雷军（...）" | 跨括号把"和雷军"整体标成 `nr`；gold `雷军` 仍记 TP，但整体多打码了"和" |
+| person_name | 和雷军（1） | s074 "林晓东（...）和雷军（...）" | 跨括号把"和雷军"整体标成 `nr`；gold `雷军` 仍记 TP，但整体多打码了"和" |
 | location | 新仓（1） | s150 "临时租用新仓" | 被标成 `ns`；同句 gold `辽宁省` 正常脱敏 |
 
 本轮把 `NER_STOPWORDS` 从 2 个（`银行卡`、`支付宝`）扩到 10 个，基于评测结果新增了 8 个通用词：`谢谢`、`长度`、`城市`、`满意度`、`籍贯`、`盖章`、`财务部`、`今天下午`。这 8 个词消除了上一轮 11 个误报占位符（`谢谢`×4、`今天下午`、`盖章`、`籍贯`、`长度`、`满意度`、`城市`、`财务部`），使 NER 误报从 15 降到 4。

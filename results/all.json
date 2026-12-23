@@ -15,8 +15,8 @@
     "negative_samples": 53,
     "gold_entities": 220,
     "dataset": "data/dataset.jsonl",
-    "dataset_sha256": "13b8bf66ff07255fe347d7655af48e8373a85c3c016d35a4b0b7abe4416e08f0",
-    "generated_at": "2026-12-22T12:51:34Z"
+    "dataset_sha256": "0ae70a9c20a085030495e8161374c975c84d409d5afac1d5309e2f9ca32fa952",
+    "generated_at": "2026-12-23T12:04:44Z"
   },
   "overall": {
     "rule": "micro",
@@ -169,7 +169,7 @@
         "placeholder": "[PERSON_2]",
         "value": "和雷军",
         "rule": "person_name",
-        "text": "订单联系人窦佳乐（18719118876）和雷军（17375090386）。",
+        "text": "订单联系人林晓东（18719118876）和雷军（17375090386）。",
         "masked_text": "订单联系人[PERSON_1]（[PHONE_1]）[PERSON_2]（[PHONE_2]）。"
       },
       {
